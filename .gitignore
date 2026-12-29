@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+mahi-closet-backup*.json
+my-photos/

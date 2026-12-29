@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@theme{--color-blush:#fff0f6;--color-petal:#ffc7de;--color-rose:#d93a7c;--color-berry:#8e1c52;--color-ink:#3b0a22;
+--font-display:"Bodoni Moda",serif;--font-sans:"Figtree",system-ui,sans-serif}
+body{@apply bg-blush text-ink font-sans}
+button,select,input{@apply cursor-pointer}
+.btn{@apply rounded-full bg-berry px-4 py-2 font-semibold text-white hover:bg-rose disabled:opacity-40}
+.chip{@apply shrink-0 rounded-full border border-petal bg-white px-3 py-1.5 text-sm}
+.on{@apply bg-berry text-white border-berry}
+.field{@apply w-full rounded-xl border border-petal bg-white p-2}
+:focus-visible{outline:3px solid #d93a7c;outline-offset:2px}
